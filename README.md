@@ -1,8 +1,10 @@
 # Ultimate Pomodoro Timer
 
-> [!TIP]
+> [!NOTE]
 > Large parts of the code in this project are AI-generated. See the [AI & Authorship Disclaimer](#ai--authorship-disclaimer) for context on how and why.
 
+> [!WARNING]
+> This project is under construction. It probably will not work correctly if you try it out. It is not feature complete by far.
 ---
 
 ## What is this?
